@@ -1,0 +1,10 @@
+handler\SemTresConsecutivosHandler.class
+handler\Handler.class
+handler\MaximoDezesseisHandler.class
+handler\MinimoOitoHandler.class
+handler\NumeroHandler.class
+handler\EspecialHandler.class
+app\ValidadorLogin.class
+handler\MinusculaHandler.class
+handler\LoginHandler.class
+handler\MaiusculaHandler.class
